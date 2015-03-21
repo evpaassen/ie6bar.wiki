@@ -1,6 +1,3 @@
-
-
-# Configuration & Customization #
 IE6Bar has some configuration options, which should provide you an easy interface to customize the behaviour of the bar a little bit. Examples of customizations are _text messages_, _supported browsers_ and _cookie expiration time_.
 
 The configuration options can be set in the _ie6bar/js/iebar.js_ (or _ie6bar/js/iebar.min.js_) file. Here you see an example of how the configuration options can be used to translate the bar:
