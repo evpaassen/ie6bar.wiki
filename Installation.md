@@ -1,6 +1,3 @@
-
-
-# Installation #
 The installation procedure needed to get IE6Bar to work is extremely simple. First, you need to make sure that you copy the <em>ie6bar</em> directory from the zip archive to the root of your site.
 
 Second, you need to take care of the dependencies, which are _jQuery_ and the _jQuery Cookie Plugin_.
